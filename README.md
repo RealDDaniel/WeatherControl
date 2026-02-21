@@ -2,8 +2,6 @@
 
 A smart home automation system that monitors real-time weather conditions and automatically controls home devices — such as windows and blinds — based on configurable rules.
 
-## Overview
-
 WeatherControl fetches current weather data from an external API and evaluates a set of rules to determine whether connected devices should be opened, closed, raised, or lowered. It is designed to be lightweight, rule-driven, and easily extensible.
 
 ## Features
@@ -20,7 +18,7 @@ WeatherControl fetches current weather data from an external API and evaluates a
 
 ## Requirements
 
-- Java 11 or higher (uses `java.net.http.HttpClient`)
+- Java 25
 - A `config.properties` file on the classpath
 
 ## Configuration
